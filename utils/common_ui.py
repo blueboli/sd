@@ -16,5 +16,5 @@ def render_footer():
     st.caption(
         "데이터 출처: [커리어넷](https://www.career.go.kr) · "
         "[대학알리미](https://www.academyinfo.go.kr)  |  "
-        "활용 AI: Gemini 2.5 Flash"
+        "활용 AI: Gemini 3.5 Flash-Lite"
     )
