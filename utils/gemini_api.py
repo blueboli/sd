@@ -75,7 +75,12 @@ JSON 이외의 설명이나 Markdown은 출력하지 마세요.
 """
     # Gemini 모델 호출
     try:
-        response = model.generate_content(prompt)
+        response = model.generate_content(
+        prompt,
+        generation_config=GenerationConfig(
+            response_mime_type="application/json"
+            )
+        )
 
     except Exception as e:
         raise RuntimeError(f"Gemini API 호출 중 오류가 발생했습니다: {e}")
