@@ -10,6 +10,7 @@ import json
 
 import streamlit as st
 import google.generativeai as genai
+from google.generativeai.types import GenerationConfig
 
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"] 
 
